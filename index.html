@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Dental Demo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+
+body{
+  background:linear-gradient(135deg,#e0f7ff,#ffffff);
+}
+
+/* NAV */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 10%;
+  background:white;
+}
+
+nav a{
+  margin:0 10px;
+  text-decoration:none;
+  color:#333;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px 10%;
+}
+
+.hero h1{font-size:45px;color:#00bcd4;}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#00bcd4;
+  color:white;
+  border-radius:25px;
+}
+
+/* CARDS */
+.section{
+  padding:60px 10%;
+  text-align:center;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  margin:10px;
+  padding:25px;
+  width:220px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* FORM */
+input,textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+button{
+  padding:12px;
+  background:#00bcd4;
+  color:white;
+  border:none;
+  border-radius:20px;
+  width:100%;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#00bcd4;
+  color:white;
+}
+
+@media(max-width:768px){
+  .hero{flex-direction:column;text-align:center;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>EliteDental</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Design Your Perfect Smile</h1>
+    <p>Modern dental clinic demo website</p>
+    <a href="#" class="btn">Book Appointment</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5" width="350">
+</section>
+
+<section class="section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Teeth Whitening</div>
+    <div class="card">Dental Implants</div>
+    <div class="card">Braces</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why Choose Us</h2>
+  <div class="cards">
+    <div class="card">Advanced Technology</div>
+    <div class="card">Expert Doctors</div>
+    <div class="card">Affordable Care</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Contact Us</h2>
+  <input placeholder="Your Name">
+  <input placeholder="Phone Number">
+  <textarea placeholder="Message"></textarea>
+  <button onclick="alert('Demo Website Only 🚀')">Submit</button>
+</section>
+
+<footer>
+  <p>© 2026 Dental Demo</p>
+</footer>
+
+</body>
+</html>
